@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="database" path="." />
+    <include domain="sharedpref" path="." />
+    <include domain="file" path="datastore" />
+    <exclude domain="file" path="RoyalYTMusic" />
+    <exclude domain="external" path="RoyalYTMusic" />
+    <exclude domain="external" path="Music/RoyalYTMusic" />
+    <exclude domain="external" path="Movies/RoyalYTMusic" />
+    <exclude domain="sharedpref" path="royal_yt_encrypted_cookie_vault.xml" />
+</full-backup-content>

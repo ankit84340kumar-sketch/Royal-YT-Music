@@ -1,0 +1,85 @@
+{
+  "entities": {
+    "VerifiedUserProfile": {
+      "title": "VerifiedUserProfile",
+      "description": "Private authenticated Google/YouTube user profile and device biometric security preferences.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Immutable Firebase Auth UID matching document ID and request.auth.uid."
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Verified Gmail address from Google Sign-In ID token."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Verified display name for the user's channel and profile."
+        },
+        "channelHandle": {
+          "type": "string",
+          "description": "Sanitized YouTube-style handle derived from the verified account."
+        },
+        "photoUrl": {
+          "type": "string",
+          "format": "uri",
+          "description": "Optional verified Google avatar URL (omitted when null)."
+        },
+        "authMethod": {
+          "type": "string",
+          "enum": ["GOOGLE_CREDENTIAL", "GOOGLE_WEB", "GOOGLE_AND_WEB"],
+          "description": "Authentication provider state linking Google Credential Manager and Google Accounts web session."
+        },
+        "biometricLockEnabled": {
+          "type": "boolean",
+          "description": "Whether Fingerprint, Face Unlock, or Device Password lock is enabled for this account."
+        },
+        "preferredCategories": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Synced preferred content categories (max 25) for this Gmail account."
+        },
+        "subscribedChannelNames": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Synced subscribed creator channel names (max 25) for this Gmail account."
+        },
+        "recentWatchTitles": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Bounded list (max 25) of recent watch history titles/artists for feed personalization."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Immutable creation timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update timestamp set via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "email",
+        "displayName",
+        "channelHandle",
+        "authMethod",
+        "biometricLockEnabled",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/VerifiedUserProfile"
+      },
+      "description": "Owner-isolated verified Google user profile and security lock settings."
+    }
+  }
+}

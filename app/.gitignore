@@ -1,0 +1,10 @@
+/build
+/release
+/*.apk
+/*.aab
+/*.ap_
+/*.hprof
+/*.log
+/.cxx
+/.externalNativeBuild
+

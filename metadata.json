@@ -1,0 +1,6 @@
+{
+  "name": "Royal YT Music",
+  "description": "Lightweight YouTube Audio-Only Streaming & Multi-Folder Offline MP3 Player with Play History, Up Next Queue, Playback Speed, and 5-Band Equalizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

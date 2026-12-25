@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Royal YT Music</string>
+    <string name="tagline">Native Background Audio, Video &amp; Offline Vault</string>
+    <string name="notification_channel_name">Media Playback Controls</string>
+    <string name="notification_channel_desc">Silent persistent controls for background and lock-screen playback</string>
+    <string name="download_channel_name">Download Progress</string>
+    <string name="download_channel_desc">Silent ongoing progress notifications for offline audio and video downloads</string>
+    <string name="alerts_channel_name">Completion &amp; Alerts</string>
+    <string name="alerts_channel_desc">Audible notifications for finished downloads, conversions, and important alerts</string>
+    <string name="new_videos_channel_name">New Videos</string>
+    <string name="new_videos_channel_desc">New uploads and alerts from your subscribed channels when signed in</string>
+    <string name="errors_channel_name">Errors</string>
+    <string name="errors_channel_desc">Download failures and playback error alerts requiring attention</string>
+    <string name="developer_name">ROYAL ANKIT AHIRAN</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_profile">You</string>
+    <string name="permission_gate_title">Allow Notifications</string>
+    <string name="permission_gate_body">Notifications are required for background &amp; lock-screen music controls.</string>
+    <string name="permission_gate_cta">Allow Notifications</string>
+    <string name="permission_open_settings">Open Settings</string>
+</resources>
